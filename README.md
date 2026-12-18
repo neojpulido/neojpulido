@@ -2,31 +2,40 @@
 
 # Juan Pulido
 
-### Enterprise AI for regulated industries
+### Principal Architect at [Pulido.ai](https://pulido.ai) · AI architecture and assurance for regulated industries
 
-[![Website](https://img.shields.io/badge/jpulido.com-4285F4?style=flat&logo=googlechrome&logoColor=white)](https://jpulido.com)&nbsp;
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/neojpulido)&nbsp;
+[![Pulido.ai](https://img.shields.io/badge/pulido.ai-16212E?style=flat&logo=googlechrome&logoColor=white)](https://pulido.ai/juan-pulido/)&nbsp;
+[![Email](https://img.shields.io/badge/hello@pulido.ai-A4501F?style=flat)](mailto:hello@pulido.ai)&nbsp;
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/neojpulido/)&nbsp;
 [![X](https://img.shields.io/badge/@neojpulido-%23000000.svg?style=flat&logo=X&logoColor=white)](https://x.com/neojpulido)
 
 </div>
 
 <br/>
 
-Since 2010, I've built the systems banks, insurers and governments cannot afford to get wrong. The hard part was never the model. It is shipping AI into production, passing the audit and keeping it running.
+For 17 years I have built the systems banks, insurers and governments cannot afford to get wrong. The hard part was never the model. It is shipping AI into production, passing the audit and keeping it running.
 
-Today that means **MLOps/LLMOps**, **RAG** and **agentic workflows** across AWS · Azure · GCP. Master of AI at Monash University · Melbourne.
+Today that means **MLOps/LLMOps**, **RAG** and **agentic workflows** on AWS · Azure · GCP, designed so a regulator can review the evidence.
 
-Before AI, I spent two decades on the systems underneath it. IBM and Oracle middleware, enterprise content management and BPM at FileNet, Documentum, Appian and UiPath scale. It is why the compliance conversation is not new to me.
+Before AI, I worked on the systems underneath it: IBM and Oracle middleware, enterprise content management and BPM with FileNet, Documentum, Appian and UiPath. That is why the compliance conversation is not new to me.
 
-> Available for contract work in **English** and **Spanish** across AU · LATAM · Spain.
+> I work through **[Pulido.ai](https://pulido.ai)**: fixed price agreed before we start, no commissions from cloud vendors, and the architect does the work. In **English** and **Spanish**, across Australia · Latin America · Spain.
 
 <br/>
+
+---
+
+### Credentials
+
+- Master of Artificial Intelligence, **Monash University** (in progress)
+- Cloud, agentic AI and automation certifications, **[verified on Credly](https://www.credly.com/users/neojpulido)**
 
 ---
 
 ### Currently
 
 - Building open-source RAG and MLOps reference architectures for regulated environments
+- Based in **Melbourne**, working with clients in **Lima**
 
 ---
 
